@@ -49,7 +49,7 @@ class GCS(learn.CloudStorage):
         cloud_folder: str,
         extensions: Optional[list[str]] = None,
     ) -> None:
-        """指定されたローカルフォルダ内のファイルをGCSバケットにアップロードする。
+        """指定されたローカルフォルダ内のファイルをGCSバケットにアップロードする．
 
         Args:
             local_folder: アップロードするローカルフォルダのパス
@@ -57,8 +57,8 @@ class GCS(learn.CloudStorage):
             extensions: アップロードするファイルの拡張子リスト（例: ['.txt', '.csv']）
                        Noneの場合はすべてのファイルをアップロード
 
-        ローカルフォルダの構造はGCS上でも維持される。
-        ローカルのファイル名とオブジェクト名が重複した場合は、ローカルのデータで上書きする。
+        ローカルフォルダの構造はGCS上でも維持される．
+        ローカルのファイル名とオブジェクト名が重複した場合は，ローカルのデータで上書きする．
         """
         # ローカルフォルダが存在するか確認
         if not local_folder.exists():
