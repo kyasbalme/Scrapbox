@@ -1,4 +1,4 @@
-# cmbd-book
+# PlaydateKaesuGaesu
 将棋AIを作ってみる
 
 ## 開発環境
