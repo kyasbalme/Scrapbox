@@ -1,4 +1,4 @@
-# PlaydateKaesuGaesu
+# Scrapbox
 将棋AIを作ってみる
 
 ## 開発環境
